@@ -55,8 +55,7 @@ The report is designed to include:
 
 ## Video Demonstration
 
-[Project demonstration – Link coming soon]
-
+(https://youtu.be/JWIVCO7uSSk)
 ## Conclusion
 
 This project demonstrates the application of data cleaning, transformation, relational data modeling, DAX calculations, and interactive data visualization to a realistic business scenario. The report is intended to help EmporiUm management better understand sales performance, identify opportunities for growth, and make informed business decisions.
